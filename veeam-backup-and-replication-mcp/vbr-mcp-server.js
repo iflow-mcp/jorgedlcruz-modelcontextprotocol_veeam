@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 // vbr-mcp-server.js
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
